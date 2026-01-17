@@ -36,7 +36,7 @@ After this is done, we were able to set and configure the default gateways and I
 
 Showing below, we were able to ping from the server to the laptop!
 
-<img width="1012" height="659" alt="image" src="https://github.com/user-attachments/assets/b13d06ea-2547-41ea-ba4f-ecd483752b80" />
+![submission](https://github.com/user-attachments/assets/b13d06ea-2547-41ea-ba4f-ecd483752b80)
 
 
 
