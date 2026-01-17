@@ -1,3 +1,45 @@
+# Lab Overview
+
+For this lab, we recreated a network comprised of an 1841 router, two 2960 switches, and a laptop and server.
+
+<img width="795" height="557" alt="image" src="https://github.com/user-attachments/assets/caabceb7-8334-4fd6-9e23-88cda3ccf9a1" />
+
+# Lab Procedure
+
+Starting off, we acquired the necessary gear:
+
+    Four ethernet cables for connections
+    One serial console cable for connection from router to workstation
+    Two switches
+    One router
+    Two workstations (and laptop for notes/PuTTY!)
+    Two Kali Linux thumbdrives
+
+We connected all of our hardware using the first two ports on each device, similar to what is shown in the diagram above. We also booted into Kali on two workstations. I installed PuTTY on my laptop and connected it to the router using the serial console cable.
+
+> Make sure the serial console cable is connected to the router on the blue port!!! It can break stuff if plugged in to the wrong port
+
+After powering on all the hardware, I plugged in for my PuTTY connection the **serial line to connect to as my COM port** (as seen in device manager).
+
+Now that I am connected, I began to configure the subnets and appropriate IPs on the router FastEthernet Interfaces. To do this, I opened a new packet tracer file and rebuilt the network. After building and configuring how I would do in this lab, I used the commands implemented to input into PuTTY. I used the commands below:
+
+    router> enable
+    router# configure terminal
+    router(config)# interface FastEthernet0/0
+    router (config-if)# ip address 192.168.3.1 255.255.255.0
+    exit
+    router(config)# interface FastEthernet0/1
+    router (config-if)# ip address 192.168.1.1 255.255.255.0
+    exit
+
+After this is done, we were able to set and configure the default gateways and IP addresses on the Kali VMs with nmtui. We set the IP addresses to 192.168.x.2/24 (depending on the subnet) and the default gateway as 192.168.x.1. Now, everything should be set up!
+
+Showing below, we were able to ping from the server to the laptop!
+
+<img width="1012" height="659" alt="image" src="https://github.com/user-attachments/assets/b13d06ea-2547-41ea-ba4f-ecd483752b80" />
+
+
+
 ### [How to reset a Cisco Router Password](https://www.cisco.com/c/en/us/support/docs/routers/1700-series-modular-access-routers/22187-pswdrec-1700.html)
 
     Have Putty or some other terminal program running on port connected to the router console cable
