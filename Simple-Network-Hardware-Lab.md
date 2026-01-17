@@ -45,6 +45,11 @@ Showing below, we were able to ping from the server to the laptop!
 
 ### **This concludes my work for this lab!**
 
+-
+
+-
+
+-
 
 ### [How to reset a Cisco Router Password](https://www.cisco.com/c/en/us/support/docs/routers/1700-series-modular-access-routers/22187-pswdrec-1700.html)
 
