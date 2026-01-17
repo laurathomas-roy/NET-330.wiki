@@ -39,9 +39,11 @@ Showing below, we were able to ping from the server to the laptop!
 ![submission](https://github.com/user-attachments/assets/b13d06ea-2547-41ea-ba4f-ecd483752b80)
 
 # Troubleshooting
-* Couldnt figure out putty
-* Need to figure out proper commands to run
-* Forgot to set default gateways
+* The first problem we ran into was being not sure about how to install PuTTY on the workstations. I ended up just installing it on my laptop and it worked just as well!
+* Once we got to the point of configuring the IPs, we were not sure on the proper commands to run. To get around not knowing syntax or commands, I created a Packet Tracer file and replicated the lab through this, translating the commands to our physical implementation!
+* Lastly, when configuring our Kali workstations, we forgot to set our default gateways, making pings not go through to the other workstation. We were able to ping once we set them!
+
+
 
 
 ### [How to reset a Cisco Router Password](https://www.cisco.com/c/en/us/support/docs/routers/1700-series-modular-access-routers/22187-pswdrec-1700.html)
