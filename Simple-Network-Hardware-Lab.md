@@ -38,6 +38,10 @@ Showing below, we were able to ping from the server to the laptop!
 
 ![submission](https://github.com/user-attachments/assets/b13d06ea-2547-41ea-ba4f-ecd483752b80)
 
+# Troubleshooting
+* Couldnt figure out putty
+* Need to figure out proper commands to run
+* Forgot to set default gateways
 
 
 ### [How to reset a Cisco Router Password](https://www.cisco.com/c/en/us/support/docs/routers/1700-series-modular-access-routers/22187-pswdrec-1700.html)
