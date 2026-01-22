@@ -68,6 +68,14 @@ After trunking is configured, I used to cross-over cables to connect between the
 ## Enable Routing
 The core switches are multi-layer and can route. We will use the EAST-core switch as the router! First, I enabled routing on the east-core switch using the following commands:
 
+        (config)ip routing (turns on routing on multilayer switches)
+        (config)interface vlan 100 (brings you into vlan interface config mode)
+        (config-if)ip address VLAN-LAST-USABLE-IP NETMASK (set the ip address for vlan 100 on a routing switch)
+
+**STUCK HERE!!!!!!!**
+
+<img width="547" height="254" alt="image" src="https://github.com/user-attachments/assets/89f09908-ede1-4114-9507-242e824e32e7" />
+
 
 
 # Troubleshooting
