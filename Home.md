@@ -9,6 +9,3 @@ Welcome to the NET-330 wiki!
 ## Module 02: VLSM
 ### LABS
 * [[Subnet Design]]
-
-### PROJECTS
-* [[Network Management: Project]]
