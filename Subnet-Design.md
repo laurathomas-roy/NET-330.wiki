@@ -41,18 +41,36 @@ Now, I need to assign the vlans on the end user devices:
         Assign Student PC's IP's from VLAN 110
         Assign Lab PC's appropriate IP's
 
-> i might be assigning default gateways wrong, not sure
-
 Now that IPs and netmasks/gateways are configured, I can move onto connecting the devices using Copper.
 
 <img width="1239" height="291" alt="{D04D584F-9F22-47A7-BCA5-62ADAA1397CE}" src="https://github.com/user-attachments/assets/d2290de8-590c-48bf-87dd-6414ae82ef6f" />
 
-As shown below, I am able to ping 
+As shown below, I am able to ping devices on the same vlan and same switch. However, I can't ping between switches yet, since they're not connected!
 
+<img width="300" height="85" alt="{F2899410-62F4-4E61-A47F-D6C9D17EF54E}" src="https://github.com/user-attachments/assets/6b431b24-05ca-4eb5-8526-9115ec6fa17b" />
+
+## Configure Trunking
+On the core switches, I configured trunk ports: 
+
+        Add vlans 100, 110, 130, and 140 to the vlan database on Core Switches
+        Configure FastEthernet 0/1 and 0/2 as trunk ports for the appropriate vlans
+
+<img width="663" height="118" alt="{E95F93F2-0A0C-49A8-81F7-A4CB082EDCE6}" src="https://github.com/user-attachments/assets/f886bd80-e294-418a-9d76-c4affee2a50b" />
+
+On the edge switches, I configure the trunk ports:
+
+<img width="666" height="136" alt="{779E3F57-FBFB-4512-B994-2A7F93D1DB8D}" src="https://github.com/user-attachments/assets/8e794d8c-49de-495c-ab53-a107fd0eca42" />
+
+After trunking is configured, I used to cross-over cables to connect between the edge switches and core switch trunk ports. Now, I can ping between two systems on the same vlan on different edge switches!
+
+<img width="1243" height="535" alt="{CE41F544-1B7A-4C5D-8754-30D1161E80F5}" src="https://github.com/user-attachments/assets/95fbd7d0-b568-4ff0-b0bb-ae6c11e28d97" />
+
+## Enable Routing
+The core switches are multi-layer and can route. We will use the EAST-core switch as the router! First, I enabled routing on the east-core switch using the following commands:
 
 
 
 # Troubleshooting
-* 
+* I accidentally did my subnetting incorrectly and went fewest hosts to most hosts. I had to redo all of my configurations and subnetting properly, this took a decent chunk of time. Don't do this again!!!!
 
 ### **This concludes my work for this lab!**
