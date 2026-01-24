@@ -5,7 +5,7 @@ For this lab, we designed a network for a school and built it in Packet tracer.
 # Lab Procedure
 For this, lab my assigned network is **10.23.0.0/16**. I made my table in Google Sheets:
 
-<img width="1083" height="172" alt="{F13D6C0B-C1AB-40F4-BD2A-B898CE452496}" src="https://github.com/user-attachments/assets/576f1f10-9bce-48ba-9f46-02cd123f2735" />
+<img width="968" height="157" alt="image" src="https://github.com/user-attachments/assets/5db0bfc3-a3ef-42ef-9345-ce347ac6084a" />
 
 After this, I moved onto configuring the network in Packet Tracer. Here's what the starting file looked like:
 
