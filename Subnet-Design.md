@@ -77,6 +77,19 @@ The core switches are multi-layer and can route. We will use the EAST-core switc
 <img width="547" height="254" alt="image" src="https://github.com/user-attachments/assets/89f09908-ede1-4114-9507-242e824e32e7" />
 
 
+    VLAN 100: 10.23.11.10/24
+        interface vlan 100
+        ip address 10.23.11.254 255.255.255.0
+    VLAN 110: 10.23.8.0/23
+        interface vlan 110
+        ip address 10.23.9.254 255.255.254.0
+    VLAN 130: 10.23.12.0/26
+        interface vlan 130
+        ip address 10.23.12.62 255.255.255.192
+    VLAN 140: 10.23.12.65/26
+        interface vlan 140
+        ip address 10.17.12.126 255.255.255.192
+
 
 # Troubleshooting
 * I accidentally did my subnetting incorrectly and went fewest hosts to most hosts. I had to redo all of my configurations and subnetting properly, this took a decent chunk of time. Don't do this again!!!!
