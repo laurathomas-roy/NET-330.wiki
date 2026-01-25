@@ -72,10 +72,7 @@ The core switches are multi-layer and can route. We will use the EAST-core switc
         (config)interface vlan 100 (brings you into vlan interface config mode)
         (config-if)ip address VLAN-LAST-USABLE-IP NETMASK (set the ip address for vlan 100 on a routing switch)
 
-**STUCK HERE!!!!!!!**
-
 <img width="547" height="254" alt="image" src="https://github.com/user-attachments/assets/89f09908-ede1-4114-9507-242e824e32e7" />
-
 
     VLAN 100: 10.23.11.10/24
         interface vlan 100
@@ -90,6 +87,8 @@ The core switches are multi-layer and can route. We will use the EAST-core switc
         interface vlan 140
         ip address 10.23.12.65 255.255.255.192
 
+## Configure East-West Trunk
+Lastly, I need to set GigabitEthernet0/1 on both core switches as trunk ports with the vlans selected. After this, I am able to ping between all of the devices!!
 
 # Troubleshooting
 * I accidentally did my subnetting incorrectly and went fewest hosts to most hosts. I had to redo all of my configurations and subnetting properly, this took a decent chunk of time. Don't do this again!!!!
