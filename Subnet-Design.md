@@ -88,7 +88,7 @@ The core switches are multi-layer and can route. We will use the EAST-core switc
         ip address 10.23.12.65 255.255.255.192
 
 ## Configure East-West Trunk
-Lastly, I need to set GigabitEthernet0/1 on both core switches as trunk ports with the vlans selected. After this, I am able to ping between all of the devices!!
+Lastly, I need to set GigabitEthernet0/1 on both core switches as trunk ports with the vlans selected and connect them with a copper cross-over. After this, I am able to ping between all of the devices!!
 
 # Troubleshooting
 * I accidentally did my subnetting incorrectly and went fewest hosts to most hosts. I had to redo all of my configurations and subnetting properly, this took a decent chunk of time. Don't do this again!!!!
