@@ -5,6 +5,7 @@ Welcome to the NET-330 wiki!
 ## Module 01: IP Review
 ### LABS
 * [[Simple Network Hardware Lab]]
+* [[Packet Tracer Review: Class Lab]]
 
 ## Module 02: VLSM
 ### LABS
