@@ -1,7 +1,6 @@
 # Lab Overview
 
-For this lab, we 
-
+For this lab, we interacted with Packet Tracer's Simulation Mode to examine packets passed between two devices across a router.
 
 # Lab Procedure
 
