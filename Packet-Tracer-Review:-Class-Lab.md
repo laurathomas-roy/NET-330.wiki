@@ -21,9 +21,7 @@ Going into Simulation Mode, I opened up the Web Browser on the Laptop Desktop. F
 ## Traffic Analysis in Packet Tracer
 Going back into Real-Time Mode, I navigated to the Router's Config Tab. Clicking the Save NVRAM button will save the router configuration. Turning it off and back on will keep it configured exactly the same!
 
-**this concludes my work for the lab!**
+### **this concludes my work for the lab!**
 
 # Troubleshooting
 * I did not run into any problems during this lab! One thing that took me a bit more time navigating the simulation packets just because it's been a little while.
-
-### **This concludes my work for this lab!**
