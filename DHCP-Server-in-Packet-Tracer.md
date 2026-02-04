@@ -23,6 +23,8 @@ Lastly, I connected the server to the East-Core-Switch using a Copper Straight-T
 # Lab Procedure
 Now, the real lab starts.
 
+https://docs.google.com/spreadsheets/d/1-TqSMIfWOZY33IyR2bAB4saLk4CHe3AB6L5irgkQ2WQ/edit?gid=957005703#gid=957005703
+
 # Troubleshooting
 * 
 
