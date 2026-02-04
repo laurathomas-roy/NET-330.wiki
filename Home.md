@@ -10,3 +10,11 @@ Welcome to the NET-330 wiki!
 ## Module 02: VLSM
 ### LABS
 * [[Subnet Design]]
+
+## Module 03: Enterprise DHCP
+### LABS
+* [[Simple DHCP Relay Hardware Lab]]
+* [[DHCP Server in Packet Tracer]]
+
+### ASSIGNMENTS
+* [[DHCP Security]]
