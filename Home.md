@@ -18,3 +18,5 @@ Welcome to the NET-330 wiki!
 
 ### ASSIGNMENTS
 * [[DHCP Security]]
+
+* [[Small Enterprise Hardware Lab]]
