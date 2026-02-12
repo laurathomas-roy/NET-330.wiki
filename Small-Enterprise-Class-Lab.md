@@ -19,6 +19,14 @@ I first designed my network on 10.23.0.0/8 (used my birthday for the second octe
 
 <img width="1268" height="131" alt="image" src="https://github.com/user-attachments/assets/041da674-0ab1-4db5-a9e0-c85dbf378b99" />
 
+I then took my table over to Packet Tracer, where I designed the network! I created a Border/Distribution layer with a 3560 MLS, a Core layer with three 2960 switches, and an Edge Layer with seven 2960 switches. 
+
+## Build
+Now, to configure. First, the Hospital Router:
+
+- enable routing (ip routing)
+- add VLANs to router
+- add IP addresses to VLAN interfaces
 
 # Notes/Troubleshooting
 * 
