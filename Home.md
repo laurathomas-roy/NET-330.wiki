@@ -19,4 +19,13 @@ Welcome to the NET-330 wiki!
 ### ASSIGNMENTS
 * [[DHCP Security]]
 
+## Module 04: DNS
+### LABS
 * [[Small Enterprise Hardware Lab]]
+
+### ASSIGNMENTS
+* [[DNS Security]]
+
+## Module 05: Small Enterprise Class Lab
+### LABS
+* [[Small Enterprise Class Lab]]
