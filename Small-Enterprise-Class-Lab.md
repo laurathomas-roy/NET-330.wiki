@@ -17,7 +17,7 @@ I first designed my network on 10.23.0.0/8 (used my birthday for the second octe
     "Counseling" VLAN used by mental health practice (150 IPs)
 
 
-<img width="1082" height="146" alt="image" src="https://github.com/user-attachments/assets/dd008a4a-055e-4794-92ee-f013a7012324" />
+<img width="1268" height="131" alt="image" src="https://github.com/user-attachments/assets/041da674-0ab1-4db5-a9e0-c85dbf378b99" />
 
 
 # Notes/Troubleshooting
