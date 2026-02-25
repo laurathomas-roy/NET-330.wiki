@@ -19,14 +19,21 @@ I first designed my network on 10.23.0.0/8 (used my birthday for the second octe
 
 <img width="1268" height="131" alt="image" src="https://github.com/user-attachments/assets/041da674-0ab1-4db5-a9e0-c85dbf378b99" />
 
-I then took my table over to Packet Tracer, where I designed the network! I created a Border/Distribution layer with a 3560 MLS, a Core layer with three 2960 switches, and an Edge Layer with seven 2960 switches. 
-
 ## Build
+I then took my table over to Packet Tracer, where I designed the network! I created a Border/Distribution layer, Core layer, and Edge layer configured as such:
+
+<img width="912" height="388" alt="image" src="https://github.com/user-attachments/assets/b7ecc43f-0be2-490a-821d-b37053717c64" />
+
 Now, to configure. First, the Hospital Router:
 
 - enable routing (ip routing)
-- add VLANs to router
+- add VLANs to router (via VLAN database)
+
+<img width="141" height="122" alt="image" src="https://github.com/user-attachments/assets/37b530cd-21d7-44f1-abd2-ec9dd98575c5" />
+
 - add IP addresses to VLAN interfaces
+
+
 
 # Notes/Troubleshooting
 * 
