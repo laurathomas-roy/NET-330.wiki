@@ -44,28 +44,41 @@ Now, to configure. First, the Hospital Router:
 
 > copy run start to save config!
 
-### Configure North-Core Switch 
-> will be able to copy to south later!
+### Configure North/South-Core Switch 
 
-- Add VLANs
+On VLAN Database, I added the VLANs (110-130) and configured the first and second port to be a trunk port. 
 
-- Configure trunk ports to connect router and edge switch
+### Configure North/South Wing Edge Switch 
 
-### Configure North Wing Edge Switch 
-> can copy to south later!
+I first added VLANs 110-130 to the VLAN Database. I then assigned ports to each VLAN: 6 clinic, 6 office, and 4 visitor:
 
-- Assign 6 ports to clinic
-- Assign 4 ports to visitor
-- Assign 6 ports to office
-- Configure trunk port to connect core switch
+<img width="471" height="81" alt="image" src="https://github.com/user-attachments/assets/b25c1cd2-9567-49c4-b662-f2c504d2b704" />
+
+Lastly, I configured the trunk port to connect to the core switch (VLANs 110-130).
 
 ### Configure Data-Center-Core switch
+The Date-Center-Core switch only uses VLAN 1, so config is minimal. 
 
-- Only uses VLAN1
 - Connect Data-Center-Core to router (trunk not required)
 
 ### Configure DHCP Server
+I first assigned my DHCP server to the proper address, `10.23.7.2`, with a default gateway of `10.23.7.1`.
 
+Next, I created DHCP pools for the client VLANs. I navigated to Services > DHCP > turned service "ON". I created four pools: 1, 110, 120, and 130.
+
+<img width="764" height="182" alt="image" src="https://github.com/user-attachments/assets/5d807853-b9ac-4995-b528-621b0454b650" />
+
+I then connected the server to the Date-Center-Core switch!
+
+Lastly, on Hospital Router, I added the following helper configurations:
+
+<img width="360" height="106" alt="image" src="https://github.com/user-attachments/assets/ec21f14c-22f8-48ca-86d2-60ba91af2eec" />
+
+
+### Configure clients in North Wing Edge
+
+
+### Configure DNS
 
 # Notes/Troubleshooting
 * 
