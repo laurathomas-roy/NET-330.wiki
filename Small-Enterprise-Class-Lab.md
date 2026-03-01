@@ -72,15 +72,43 @@ I then connected the server to the Date-Center-Core switch!
 
 Lastly, on Hospital Router, I added the following helper configurations:
 
-<img width="360" height="106" alt="image" src="https://github.com/user-attachments/assets/ec21f14c-22f8-48ca-86d2-60ba91af2eec" />
+<img width="316" height="120" alt="image" src="https://github.com/user-attachments/assets/71c1eeb4-07e3-43c2-9b9c-7f4b16bccf75" />
+
+> At this point in the lab, I started over so VLANs are different! Sorry!
+
+I now get correct DHCP assignments!
+
+<img width="561" height="477" alt="image" src="https://github.com/user-attachments/assets/44cb197b-15ba-4ab1-a12a-9e9c51fc2ff3" />
+
+Below shows two PCs on different subnets pinging one another:
+
+<img width="1123" height="825" alt="image" src="https://github.com/user-attachments/assets/18b76c81-3dae-40e5-87bd-714fedab6c85" />
 
 
-### Configure clients in North Wing Edge
+### Configure clients in South Wing Core/Edge
+Now that I have DHCP working, I can configure the clients in South Wing Core/Edge. I added VLANs and configured the interface range for VLAN assignments. I can now ping between North and South!
 
+<img width="719" height="346" alt="image" src="https://github.com/user-attachments/assets/04ad1270-c207-4e20-aeb8-fc259b0c8ea4" />
 
 ### Configure DNS
+Lastly, DNS! I assigned the DNS server an IP address of `10.23.7.3`. I then enabled DNS services and created two A records for my servers:
+
+<img width="657" height="253" alt="image" src="https://github.com/user-attachments/assets/53ae1769-4e79-4ced-9b69-9cdb259b0471" />
+
+I lastly updated the DHCP server to assign DNS server to clients:
+
+<img width="757" height="206" alt="image" src="https://github.com/user-attachments/assets/f584d911-4641-42e7-b578-df013c72f8bd" />
+
+I verified that clients can now resolve server IPs:
+
+`ipconfig /release`<br>
+`ipconfig /renew`
+
+<img width="493" height="430" alt="image" src="https://github.com/user-attachments/assets/2836d06f-410d-4b24-9c82-fbec46d6a1d1" />
+
+YAY!!!
 
 # Notes/Troubleshooting
-* 
+* I had to start this lab over because things got too confusing and I was doing it while sick. After coming back to it and taking a look at my notes, I had a much easier time completing it!
 
 ### **This concludes my work for this lab!**
