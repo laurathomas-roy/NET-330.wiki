@@ -27,6 +27,19 @@ Lastly, I configured pools and assigned them properly:
 
 Below shows configured NAT with the ip nat translation table:
 
+<img width="525" height="158" alt="image" src="https://github.com/user-attachments/assets/0bd0ec44-c47f-46da-89dd-bfb3ade7d70f" />
 
+> NOTE: you need to send pings from the PCs to generate the table entries!
+
+<img width="428" height="123" alt="image" src="https://github.com/user-attachments/assets/ca771e97-b37a-44d8-ae7a-7c9a491601fc" />
+
+## Configure Static NAT on Border Router
+We lastly configured NAT on the Border Router so the BT Server can access the Ireland Pub Web Server. The web server is assigned to a 192.168.7.0/24 address, but needs to be reached on a 219.93.144.0 address by the BT server. To accomplish this, I did the following command:
+
+<img width="468" height="38" alt="image" src="https://github.com/user-attachments/assets/ef4e7a5d-9a5b-4e86-a6ea-bdcaa1f8d16c" />
+
+Now, the BT server can access the Ireland Web server!
+
+<img width="703" height="329" alt="image" src="https://github.com/user-attachments/assets/2865c9c6-f860-4a39-8bf2-da0d6d30381b" />
 
 ### **This concludes my work for this lab!**
