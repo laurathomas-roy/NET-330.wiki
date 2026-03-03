@@ -32,8 +32,16 @@ However, since there is no direct route to 10.0.0.2 from the 30.0.0.0/8 network,
 <img width="387" height="111" alt="image" src="https://github.com/user-attachments/assets/14025202-ad95-45c1-a45e-c2d490829d4c" />
 
 ## Configure Static NAT on Router 1
+Time to define "Inside" and "Outside" on my NAT interfaces:
 
-# Notes/Troubleshooting
-* 
+<img width="318" height="93" alt="image" src="https://github.com/user-attachments/assets/667cc5a4-4377-4b56-aab4-c259740882a4" />
+
+And create the static rule:
+
+`R1(config)#ip nat inside source static 10.0.0.2 50.0.0.1`
+
+I can now ping the web server using its NAT address of 50.0.0.1! On the web page of a PC:
+
+<img width="568" height="217" alt="image" src="https://github.com/user-attachments/assets/90982d92-07d7-4f47-a944-bd87bc899cd9" />
 
 ### **This concludes my work for this lab!**
