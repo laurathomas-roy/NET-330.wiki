@@ -29,3 +29,9 @@ Welcome to the NET-330 wiki!
 ## Module 05: Small Enterprise Class Lab
 ### LABS
 * [[Small Enterprise Class Lab]]
+
+## Module 06: NAT
+### LABS
+* [[NAT Configuration - Static NAT]]
+* [[NAT Configuration - PAT]]
+* [[NAT - Champlain Example Lab]]
