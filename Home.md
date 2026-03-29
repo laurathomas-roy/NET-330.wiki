@@ -37,9 +37,6 @@ Welcome to the NET-330 wiki!
 * [[NAT - Champlain Example Lab]]
 
 ## Module 08: OSPF
-### ASSIGNMENTS
-* [[OSPF Authentication]]
-
 ### LABS
 * [[OSPF PT Activity]]
 
