@@ -35,3 +35,19 @@ Welcome to the NET-330 wiki!
 * [[NAT Configuration - Static NAT]]
 * [[NAT Configuration - PAT]]
 * [[NAT - Champlain Example Lab]]
+
+## Module 07: DNS
+### LABS
+* [[Class Hardware Lab-7]]
+
+## Module 08: OSPF
+### ASSIGNMENTS
+* [[OSPF Authentication]]
+
+### LABS
+* [[OSPF PT Activity]]
+
+## Module 09: BGP
+### LABS
+* [[Build a Network: Challenge 1]]
+* [[Build a Network: Challenge 2]]
