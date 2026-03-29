@@ -36,10 +36,6 @@ Welcome to the NET-330 wiki!
 * [[NAT Configuration - PAT]]
 * [[NAT - Champlain Example Lab]]
 
-## Module 07: DNS
-### LABS
-* [[Class Hardware Lab-7]]
-
 ## Module 08: OSPF
 ### ASSIGNMENTS
 * [[OSPF Authentication]]
