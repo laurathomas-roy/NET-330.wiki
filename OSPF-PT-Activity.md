@@ -35,19 +35,16 @@ Next, I set the following router configurations for each of the routers:
     gig0/1: 10.23.40.1/24 (West-Switch)
 
 **East-Router2**:
+    gig0/0: 10.23.1.22/30 (DataCenter-Router3)
+    gig0/1: 10.23.20.1/24 (East-Switch)
 
-    gig0/1: 10.17.20.1/24 (East-Switch)
+**DataCenter-Router3**:
+    gig0/0: 10.23.1.21/30 (East-Router2)
+    gig0/1: 10.23.1.33/30 (West-Router4)
+    gig0/2: 10.23.1.2/30 (Border-Router1)
 
-
-datacenter-router
-
-    gig0/1: 10.17.1.33/30 (datacenter-router --> west-router)
-    gig0/0: 10.17.1.21/30 (datacenter-router --> east-router)
-    gig0/2: 10.17.1.2/30 (datacenter-router --> border-router)
-
-border-router
-
-    gig0/9: 10.17.1.1/30 (border-router --> datacenter-router)
+**Border-Router1**:
+    gig0/9: 10.23.1.1/30 (DataCenter-Router3)
 
 
 
