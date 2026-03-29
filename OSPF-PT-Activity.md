@@ -31,19 +31,23 @@ First I turned on the required interfaces on the routers to make the connections
 Next, I set the following router configurations for each of the routers:
 
 **West-Router4**:
+
     gig0/0: 10.23.1.34/30 (DataCenter-Router3)
     gig0/1: 10.23.40.1/24 (West-Switch)
 
 **East-Router2**:
+
     gig0/0: 10.23.1.22/30 (DataCenter-Router3)
     gig0/1: 10.23.20.1/24 (East-Switch)
 
 **DataCenter-Router3**:
+
     gig0/0: 10.23.1.21/30 (East-Router2)
     gig0/1: 10.23.1.33/30 (West-Router4)
     gig0/2: 10.23.1.2/30 (Border-Router1)
 
 **Border-Router1**:
+
     gig0/9: 10.23.1.1/30 (DataCenter-Router3)
 
 
