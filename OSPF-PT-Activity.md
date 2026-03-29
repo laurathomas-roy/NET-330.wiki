@@ -1,6 +1,6 @@
 # Lab Overview
 
-For this lab, we 
+For this lab, we configured OSPF for a small enterprise with 4 routers.
 
 # Lab Procedure
 
@@ -50,7 +50,70 @@ Next, I set the following router configurations for each of the routers:
 
     gig0/9: 10.23.1.1/30 (DataCenter-Router3)
 
+### OSPF
+On every router, `router ospf 1` to create the OSPF instance. Next, on every router, advertising area 0 to all connected networks:
 
+**West-Router4**:
 
+    network 10.23.1.32 0.0.0.3 area 0
+    network 10.23.40.0 0.0.0.255 area 0
+
+**East-Router2**:
+
+    network 10.23.1.20 0.0.0.3 area 0
+    network 10.23.20.0 0.0.0.255 area 0
+
+**DataCenter-Router3**:
+
+    network 10.23.1.20 0.0.0.3 area 0
+    network 10.23.1.32 0.0.0.3 area 0
+    network 10.23.1.0 0.0.0.3 area 0
+
+**Border-Router1**:
+
+    network 10.23.1.0 0.0.0.3 area 0
+
+East PC can now ping West PC!
+
+<img width="487" height="77" alt="image" src="https://github.com/user-attachments/assets/03b25b1e-8520-4ba6-8008-ee4ecd4a3735" />
+
+Outputs of `sh ip route` on the Data Center router, showing all of the networks in the table with East and West being acquired through OSPF:
+
+<img width="531" height="265" alt="image" src="https://github.com/user-attachments/assets/4b8df73d-ba2f-47c8-a9a0-02f32fcf436b" />
+
+### OSPF Authentication
+For my authentication method, I am going to use Type 1, or cleartext password. On each router, I did the following:
+
+**West-Router4**:
+
+    interface gig0/0
+    ip ospf message-digest-key 1 md5 passwordOne
+    ip ospf authentication message-digest
+
+**East-Router2**:
+
+    interface gig0/0
+    ip ospf message-digest-key 1 md5 passwordTwo
+    ip ospf authentication message-digest
+
+**DataCenter-Router3**:
+
+    interface gig0/0
+    ip ospf message-digest-key 1 md5 passwordTwo
+    ip ospf authentication message-digest
+    interface gig0/1
+    ip ospf message-digest-key 1 md5 passwordOne
+    ip ospf authentication message-digest
+    interface gig0/2
+    ip ospf message-digest-key 1 md5 passwordThree
+    ip ospf authentication message-digest
+
+**Border-Router1**:
+
+    interface gig0/0
+    ip ospf message-digest-key 1 md5 passwordThree
+    ip ospf authentication message-digest
+
+All configured!!
 
 ### **This concludes my work for this lab!**
