@@ -12,6 +12,7 @@ BTV Router:
     interface fa0/1
     ip address 192.168.2.2 255.255.255.0
     ip route 0.0.0.0 0.0.0.0 192.168.2.1
+    no shutdown
 
     router bgp 3033
     neighbor 192.168.2.1 remote-as 1010
