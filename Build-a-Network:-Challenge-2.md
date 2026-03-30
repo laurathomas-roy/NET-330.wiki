@@ -2,6 +2,8 @@
 
 For this lab, we continued configuring our Foster 202 Network, while now introducing Border Gateway Protocol, or BGP, into the enterprise.
 
+<img width="1413" height="722" alt="image" src="https://github.com/user-attachments/assets/689d6ef6-98a2-4815-9c49-6b5056d27f71" />
+
 # Lab Procedure
 I configured the routers as such:
 
