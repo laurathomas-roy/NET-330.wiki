@@ -86,5 +86,22 @@ Customer Router:
     neighbor 192.168.4.1 remote-as 2054
     network 10.200.24.0 mask 255.255.255.0
 
+The Customer PC is now able to ping the Data-Center Station!
+
+<img width="1434" height="511" alt="image" src="https://github.com/user-attachments/assets/26812644-f72a-46b9-82e6-48c693571864" />
+
+Below show the `sh ip route` results for the different routers:
+
+BTV-Router:
+
+<img width="668" height="452" alt="image" src="https://github.com/user-attachments/assets/0c21863b-fc8b-4517-844e-afdce9bff9bb" />
+
+Vermont ISP:
+
+<img width="675" height="465" alt="image" src="https://github.com/user-attachments/assets/4f635692-3838-4be6-b117-329db80b129c" />
+
+Pacific ISP:
+
+<img width="667" height="431" alt="image" src="https://github.com/user-attachments/assets/6dbe98b4-ad8d-4ea6-b258-2f5fe3350eea" />
 
 ### **This concludes my work for this lab!**
