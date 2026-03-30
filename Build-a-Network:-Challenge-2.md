@@ -80,6 +80,7 @@ Customer Router:
     no shutdown
     interface Serial 0/1/0
     ip address 192.168.4.2 255.255.255.252
+    no shutdown
 
     router bgp 5132
     neighbor 192.168.4.1 remote-as 2054
