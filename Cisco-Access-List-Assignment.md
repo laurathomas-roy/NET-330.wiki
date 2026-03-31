@@ -49,6 +49,9 @@ I created and named an extended ACL: EXTEND-1. I then blocked traffic from the 1
 ### Test the Extended ACL
 From PC1, I pinged 200.200.200.0 on R1. These pings should fail, because all traffic from the 192.168.10.0/24 network is filtered when the destination is 200.200.200.1. If the destination is any other address, the pings should succeed.
 
+<img width="497" height="255" alt="image" src="https://github.com/user-attachments/assets/5266b371-1679-480c-987d-a2fe054123e5" />
+
+<img width="592" height="181" alt="image" src="https://github.com/user-attachments/assets/894ba632-91c1-4cfc-b4c3-611fd9aaa87e" />
 
 
 ### **This concludes my work for this lab!**
