@@ -36,6 +36,19 @@ When greater granularity is required, you should use an extended ACL. Extended A
 ### Creating the extended ACL
 I created and named an extended ACL: EXTEND-1. I then blocked traffic from the 192.168.10.0/24 network to the host, permitting all other traffic.
 
+    ip access-list extended EXTEND-1
+    deny ip 192.168.10.0 0.0.0.255 host 200.200.200.1
+    permit ip any any
+
+### Apply the ACL
+
+    int serial 0/0/0
+    ip access-group EXTEND-1 in
+    copy run start
+
+### Test the Extended ACL
+From PC1, I pinged 200.200.200.0 on R1. These pings should fail, because all traffic from the 192.168.10.0/24 network is filtered when the destination is 200.200.200.1. If the destination is any other address, the pings should succeed.
+
 
 
 ### **This concludes my work for this lab!**
