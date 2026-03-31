@@ -44,3 +44,7 @@ Welcome to the NET-330 wiki!
 ### LABS
 * [[Build a Network: Challenge 1]]
 * [[Build a Network: Challenge 2]]
+
+## Module 11: Network Zoning
+### LABS
+* [[Cisco Access-List Assignment]]
