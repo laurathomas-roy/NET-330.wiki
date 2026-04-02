@@ -74,9 +74,8 @@ On R1, I created and named an extended ACL: EXTEND-2. I then blocked traffic fro
 
 ## BONUS: Configure only Mail access to the Mail Server
 
-
 ### Creating the extended ACL
-On R1, I created and named an extended ACL: EXTEND-3. I then blocked traffic from the 192.168.10.0/24 network to the host, permitting all other traffic.
+On R1, I created and named an extended ACL: EXTEND-3. I then permitted traffic to only 192.168.20.200:25, denying all other traffic.
 
     ip access-list extended EXTEND-3
     permit tcp any host 192.168.20.200 eq 25
