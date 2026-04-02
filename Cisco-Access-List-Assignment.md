@@ -53,5 +53,53 @@ From PC1, I pinged 200.200.200.0 on R1. These pings should fail, because all tra
 
 <img width="592" height="181" alt="image" src="https://github.com/user-attachments/assets/894ba632-91c1-4cfc-b4c3-611fd9aaa87e" />
 
+## BONUS: deny access from the ISP to the File Server
 
-### **This concludes my work for this lab!**
+### Creating the extended ACL
+On R1, I created and named an extended ACL: EXTEND-2. I then blocked traffic from the 192.168.10.0/24 network to the host, permitting all other traffic.
+
+    ip access-list extended EXTEND-2
+    deny ip 200.200.200.0 0.0.0.255 host 192.168.20.210
+    permit ip any any
+
+### Apply the ACL
+
+    int serial 0/2/0
+    ip access-group EXTEND-2 in
+    copy run start
+
+### Test the Extended ACL
+
+<img width="853" height="476" alt="image" src="https://github.com/user-attachments/assets/5c72d7f4-b698-417d-82c8-cd353a7bef87" />
+
+## BONUS: Configure only Mail access to the Mail Server
+
+
+### Creating the extended ACL
+On R1, I created and named an extended ACL: EXTEND-3. I then blocked traffic from the 192.168.10.0/24 network to the host, permitting all other traffic.
+
+    ip access-list extended EXTEND-3
+    permit tcp any host 192.168.20.200 eq 25
+    deny ip any any
+
+### Apply the ACL
+
+    int serial 0/0/0
+    ip access-group EXTEND-3 in
+    copy run start
+
+### Test the Extended ACL
+
+<img width="236" height="71" alt="image" src="https://github.com/user-attachments/assets/7052c036-fb4d-436a-9b27-de9e01ced7a4" />
+
+## Results
+
+<img width="461" height="451" alt="image" src="https://github.com/user-attachments/assets/2f429ff0-647a-4983-a38f-4df967e0a72c" />
+
+<img width="485" height="110" alt="image" src="https://github.com/user-attachments/assets/6a1edfb1-4a08-47c8-a5bd-51cf623ad933" />
+
+**This concludes my work for this lab!**
+
+### Reflection/Troubleshooting
+* The main thing I had trouble with in this lab was figuring out the syntax of the commands I was supposed to run. However, I solved this problem by reviewing the class slides and looking at cisco documentation.
+* Overall, I thought this lab was cool! I liked going through the activity, I feel like it helped me learn more about exactly what I was doing.
