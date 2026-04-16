@@ -48,3 +48,18 @@ Welcome to the NET-330 wiki!
 ## Module 11: Network Zoning
 ### LABS
 * [[Cisco Access-List Assignment]]
+
+## Module 12: IPv6
+### LABS
+* [[IPv6 PT Lab]]
+
+## Module 13: VPN
+### LABS
+* [[IPSEC PT Lab]]
+
+### ASSIGNMENTS
+* [[VPN Research]]
+
+## Final Project
+* [[Final Project Part 1]]
+* [[Final Project Part 2]]
